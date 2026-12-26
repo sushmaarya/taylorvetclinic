@@ -1,0 +1,6 @@
+{
+  "name": "Taylor Veterinary Clinic",
+  "description": "Full-service veterinary hospital in Red Deer, Alberta offering wellness exams, surgery, dentistry, diagnostics, exotic pet care, emergency services, grooming, and a self-dog wash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
